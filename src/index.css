@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  
+  --color-plum-50: #FAF9F6;
+  --color-plum-100: #F6EDF2;
+  --color-plum-200: #EAD0DD;
+  --color-plum-300: #D8AAC1;
+  --color-plum-400: #C27DA1;
+  --color-plum-500: #A85281;
+  --color-plum-600: #883B65;
+  --color-plum-700: #712E52;
+  --color-plum-800: #4A154B;
+  --color-plum-900: #340e34;
+  --color-pink-100: #FDE8E9;
+  --color-pink-200: #F4B3C2;
+  --color-pink-300: #fbcfe8;
+  --color-pink-400: #f472b6;
+  --color-pink-500: #ec4899;
+  --color-pink-600: #db2777;
+  --color-pink-900: #831843;
+}
+
+body {
+  @apply bg-[#FAF9F6] text-slate-900 font-sans;
+}
